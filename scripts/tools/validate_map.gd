@@ -5,7 +5,8 @@ const MapScript := preload("res://scripts/map/grid_map.gd")
 const GRAPH_PATH := "res://data/map_graph.json"
 const EXPECTED_IDS: Array[String] = ["place_centrale", "commissariat", "bibliotheque", "cafe",
 		"epicerie", "eglise", "parc", "ruelle", "entrepot", "maison_nord", "maison_est",
-		"maison_ouest", "maison_sud"]
+		"maison_ouest", "maison_sud", "mairie", "clinique", "motel", "bar", "salon_coiffure",
+		"maison_dunes", "maison_port", "maison_phare", "cimetiere", "foret", "marais", "plage"]
 
 var _failures := 0
 
@@ -13,10 +14,10 @@ var _failures := 0
 func _init() -> void:
 	var map := MapScript.new()
 	map.load_map()
-	_report("1. Grille 64×40 et légende", map.errors)
+	_report("1. Grille 96×56 et légende", map.errors)
 	if map.errors.is_empty():
 		var id_errors := _check_ids(map)
-		_report("2. Les 13 identifiants, sans doublon", id_errors)
+		_report("2. Les 25 identifiants, sans doublon", id_errors)
 		if id_errors.is_empty():
 			_report("3. Rectangles sans chevauchement, dans la carte", _check_rects(map))
 			_report("4. Entrées praticables et bien placées", _check_entrances(map))

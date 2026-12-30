@@ -1,7 +1,7 @@
 {
   "grid": {
-    "width": 64,
-    "height": 40,
+    "width": 96,
+    "height": 56,
     "tile_size": 16
   },
   "nodes": [
@@ -9,11 +9,11 @@
       "id": "place_centrale",
       "name": "Place centrale",
       "entrance": [
-        31,
+        45,
         24
       ],
       "center": [
-        32,
+        46,
         20
       ]
     },
@@ -21,11 +21,11 @@
       "id": "commissariat",
       "name": "Commissariat",
       "entrance": [
-        10,
+        24,
         9
       ],
       "center": [
-        10,
+        24,
         7
       ]
     },
@@ -33,11 +33,11 @@
       "id": "bibliotheque",
       "name": "Bibliothèque",
       "entrance": [
-        31,
+        45,
         11
       ],
       "center": [
-        32,
+        46,
         8
       ]
     },
@@ -45,23 +45,23 @@
       "id": "cafe",
       "name": "Café",
       "entrance": [
-        42,
+        56,
         19
       ],
       "center": [
-        46,
+        60,
         19
       ]
     },
     {
       "id": "epicerie",
-      "name": "Épicerie",
+      "name": "7/11",
       "entrance": [
-        21,
+        35,
         19
       ],
       "center": [
-        18,
+        32,
         19
       ]
     },
@@ -69,11 +69,11 @@
       "id": "eglise",
       "name": "Église",
       "entrance": [
-        51,
+        65,
         29
       ],
       "center": [
-        52,
+        66,
         33
       ]
     },
@@ -81,11 +81,11 @@
       "id": "parc",
       "name": "Parc",
       "entrance": [
-        10,
+        24,
         29
       ],
       "center": [
-        10,
+        24,
         34
       ]
     },
@@ -93,11 +93,11 @@
       "id": "ruelle",
       "name": "Ruelle",
       "entrance": [
-        51,
+        65,
         25
       ],
       "center": [
-        52,
+        66,
         20
       ]
     },
@@ -105,11 +105,11 @@
       "id": "entrepot",
       "name": "Entrepôt",
       "entrance": [
-        55,
+        69,
         9
       ],
       "center": [
-        56,
+        70,
         6
       ]
     },
@@ -117,11 +117,11 @@
       "id": "maison_nord",
       "name": "Maison Nord",
       "entrance": [
-        21,
+        35,
         8
       ],
       "center": [
-        22,
+        36,
         6
       ]
     },
@@ -129,11 +129,11 @@
       "id": "maison_est",
       "name": "Maison Est",
       "entrance": [
-        58,
+        72,
         20
       ],
       "center": [
-        59,
+        73,
         18
       ]
     },
@@ -141,11 +141,11 @@
       "id": "maison_ouest",
       "name": "Maison Ouest",
       "entrance": [
-        6,
+        20,
         18
       ],
       "center": [
-        4,
+        18,
         18
       ]
     },
@@ -153,12 +153,156 @@
       "id": "maison_sud",
       "name": "Maison Sud",
       "entrance": [
-        29,
+        43,
         31
       ],
       "center": [
-        30,
+        44,
         33
+      ]
+    },
+    {
+      "id": "mairie",
+      "name": "Mairie",
+      "entrance": [
+        83,
+        21
+      ],
+      "center": [
+        88,
+        21
+      ]
+    },
+    {
+      "id": "clinique",
+      "name": "Clinique",
+      "entrance": [
+        86,
+        10
+      ],
+      "center": [
+        87,
+        7
+      ]
+    },
+    {
+      "id": "motel",
+      "name": "Motel",
+      "entrance": [
+        83,
+        33
+      ],
+      "center": [
+        88,
+        34
+      ]
+    },
+    {
+      "id": "bar",
+      "name": "Bar",
+      "entrance": [
+        35,
+        31
+      ],
+      "center": [
+        36,
+        34
+      ]
+    },
+    {
+      "id": "salon_coiffure",
+      "name": "Salon de coiffure",
+      "entrance": [
+        53,
+        31
+      ],
+      "center": [
+        54,
+        34
+      ]
+    },
+    {
+      "id": "maison_dunes",
+      "name": "Maison Dunes",
+      "entrance": [
+        40,
+        42
+      ],
+      "center": [
+        41,
+        44
+      ]
+    },
+    {
+      "id": "maison_port",
+      "name": "Maison Port",
+      "entrance": [
+        51,
+        42
+      ],
+      "center": [
+        52,
+        44
+      ]
+    },
+    {
+      "id": "maison_phare",
+      "name": "Maison Phare",
+      "entrance": [
+        69,
+        42
+      ],
+      "center": [
+        70,
+        44
+      ]
+    },
+    {
+      "id": "cimetiere",
+      "name": "Cimetière",
+      "entrance": [
+        75,
+        30
+      ],
+      "center": [
+        76,
+        34
+      ]
+    },
+    {
+      "id": "foret",
+      "name": "Forêt",
+      "entrance": [
+        12,
+        12
+      ],
+      "center": [
+        6,
+        12
+      ]
+    },
+    {
+      "id": "marais",
+      "name": "Marais",
+      "entrance": [
+        12,
+        27
+      ],
+      "center": [
+        6,
+        36
+      ]
+    },
+    {
+      "id": "plage",
+      "name": "Plage",
+      "entrance": [
+        58,
+        46
+      ],
+      "center": [
+        51,
+        48
       ]
     }
   ],
@@ -166,7 +310,7 @@
     "place_centrale": {
       "place_centrale": 0,
       "commissariat": 36,
-      "bibliotheque": 13,
+      "bibliotheque": 15,
       "cafe": 16,
       "epicerie": 15,
       "eglise": 25,
@@ -176,7 +320,19 @@
       "maison_nord": 26,
       "maison_est": 35,
       "maison_ouest": 31,
-      "maison_sud": 9
+      "maison_sud": 9,
+      "mairie": 45,
+      "clinique": 55,
+      "motel": 47,
+      "bar": 17,
+      "salon_coiffure": 15,
+      "maison_dunes": 23,
+      "maison_port": 24,
+      "maison_phare": 42,
+      "cimetiere": 36,
+      "foret": 45,
+      "marais": 36,
+      "plage": 35
     },
     "commissariat": {
       "place_centrale": 36,
@@ -191,10 +347,22 @@
       "maison_nord": 14,
       "maison_est": 61,
       "maison_ouest": 13,
-      "maison_sud": 41
+      "maison_sud": 41,
+      "mairie": 71,
+      "clinique": 67,
+      "motel": 83,
+      "bar": 33,
+      "salon_coiffure": 51,
+      "maison_dunes": 49,
+      "maison_port": 60,
+      "maison_phare": 78,
+      "cimetiere": 72,
+      "foret": 15,
+      "marais": 30,
+      "plage": 71
     },
     "bibliotheque": {
-      "place_centrale": 13,
+      "place_centrale": 15,
       "commissariat": 25,
       "bibliotheque": 0,
       "cafe": 19,
@@ -206,14 +374,26 @@
       "maison_nord": 15,
       "maison_est": 38,
       "maison_ouest": 32,
-      "maison_sud": 22
+      "maison_sud": 22,
+      "mairie": 48,
+      "clinique": 44,
+      "motel": 60,
+      "bar": 30,
+      "salon_coiffure": 28,
+      "maison_dunes": 36,
+      "maison_port": 37,
+      "maison_phare": 55,
+      "cimetiere": 49,
+      "foret": 34,
+      "marais": 49,
+      "plage": 48
     },
     "cafe": {
       "place_centrale": 16,
       "commissariat": 42,
       "bibliotheque": 19,
       "cafe": 0,
-      "epicerie": 21,
+      "epicerie": 23,
       "eglise": 21,
       "parc": 42,
       "ruelle": 19,
@@ -221,13 +401,25 @@
       "maison_nord": 32,
       "maison_est": 31,
       "maison_ouest": 43,
-      "maison_sud": 25
+      "maison_sud": 25,
+      "mairie": 41,
+      "clinique": 41,
+      "motel": 43,
+      "bar": 33,
+      "salon_coiffure": 15,
+      "maison_dunes": 39,
+      "maison_port": 32,
+      "maison_phare": 38,
+      "cimetiere": 32,
+      "foret": 51,
+      "marais": 52,
+      "plage": 31
     },
     "epicerie": {
       "place_centrale": 15,
       "commissariat": 23,
       "bibliotheque": 18,
-      "cafe": 21,
+      "cafe": 23,
       "epicerie": 0,
       "eglise": 40,
       "parc": 23,
@@ -236,7 +428,19 @@
       "maison_nord": 13,
       "maison_est": 50,
       "maison_ouest": 24,
-      "maison_sud": 20
+      "maison_sud": 20,
+      "mairie": 60,
+      "clinique": 60,
+      "motel": 62,
+      "bar": 14,
+      "salon_coiffure": 30,
+      "maison_dunes": 28,
+      "maison_port": 39,
+      "maison_phare": 57,
+      "cimetiere": 51,
+      "foret": 32,
+      "marais": 33,
+      "plage": 50
     },
     "eglise": {
       "place_centrale": 25,
@@ -251,7 +455,19 @@
       "maison_nord": 51,
       "maison_est": 16,
       "maison_ouest": 56,
-      "maison_sud": 26
+      "maison_sud": 26,
+      "mairie": 26,
+      "clinique": 40,
+      "motel": 24,
+      "bar": 34,
+      "salon_coiffure": 16,
+      "maison_dunes": 40,
+      "maison_port": 29,
+      "maison_phare": 23,
+      "cimetiere": 13,
+      "foret": 70,
+      "marais": 55,
+      "plage": 26
     },
     "parc": {
       "place_centrale": 26,
@@ -266,7 +482,19 @@
       "maison_nord": 32,
       "maison_est": 57,
       "maison_ouest": 15,
-      "maison_sud": 21
+      "maison_sud": 21,
+      "mairie": 67,
+      "clinique": 81,
+      "motel": 65,
+      "bar": 13,
+      "salon_coiffure": 31,
+      "maison_dunes": 29,
+      "maison_port": 40,
+      "maison_phare": 58,
+      "cimetiere": 54,
+      "foret": 29,
+      "marais": 14,
+      "plage": 51
     },
     "ruelle": {
       "place_centrale": 23,
@@ -281,7 +509,19 @@
       "maison_nord": 49,
       "maison_est": 14,
       "maison_ouest": 54,
-      "maison_sud": 28
+      "maison_sud": 28,
+      "mairie": 24,
+      "clinique": 38,
+      "motel": 26,
+      "bar": 36,
+      "salon_coiffure": 18,
+      "maison_dunes": 42,
+      "maison_port": 31,
+      "maison_phare": 25,
+      "cimetiere": 15,
+      "foret": 68,
+      "marais": 55,
+      "plage": 28
     },
     "entrepot": {
       "place_centrale": 39,
@@ -296,7 +536,19 @@
       "maison_nord": 41,
       "maison_est": 16,
       "maison_ouest": 58,
-      "maison_sud": 48
+      "maison_sud": 48,
+      "mairie": 26,
+      "clinique": 22,
+      "motel": 38,
+      "bar": 56,
+      "salon_coiffure": 38,
+      "maison_dunes": 62,
+      "maison_port": 51,
+      "maison_phare": 37,
+      "cimetiere": 27,
+      "foret": 60,
+      "marais": 75,
+      "plage": 48
     },
     "maison_nord": {
       "place_centrale": 26,
@@ -311,7 +563,19 @@
       "maison_nord": 0,
       "maison_est": 51,
       "maison_ouest": 25,
-      "maison_sud": 31
+      "maison_sud": 31,
+      "mairie": 61,
+      "clinique": 57,
+      "motel": 73,
+      "bar": 25,
+      "salon_coiffure": 41,
+      "maison_dunes": 39,
+      "maison_port": 50,
+      "maison_phare": 68,
+      "cimetiere": 62,
+      "foret": 27,
+      "marais": 42,
+      "plage": 61
     },
     "maison_est": {
       "place_centrale": 35,
@@ -326,7 +590,19 @@
       "maison_nord": 51,
       "maison_est": 0,
       "maison_ouest": 66,
-      "maison_sud": 40
+      "maison_sud": 40,
+      "mairie": 12,
+      "clinique": 26,
+      "motel": 24,
+      "bar": 48,
+      "salon_coiffure": 30,
+      "maison_dunes": 54,
+      "maison_port": 43,
+      "maison_phare": 25,
+      "cimetiere": 13,
+      "foret": 70,
+      "marais": 67,
+      "plage": 40
     },
     "maison_ouest": {
       "place_centrale": 31,
@@ -341,7 +617,19 @@
       "maison_nord": 25,
       "maison_est": 66,
       "maison_ouest": 0,
-      "maison_sud": 36
+      "maison_sud": 36,
+      "mairie": 76,
+      "clinique": 74,
+      "motel": 78,
+      "bar": 28,
+      "salon_coiffure": 46,
+      "maison_dunes": 44,
+      "maison_port": 55,
+      "maison_phare": 73,
+      "cimetiere": 67,
+      "foret": 16,
+      "marais": 19,
+      "plage": 66
     },
     "maison_sud": {
       "place_centrale": 9,
@@ -356,7 +644,343 @@
       "maison_nord": 31,
       "maison_est": 40,
       "maison_ouest": 36,
-      "maison_sud": 0
+      "maison_sud": 0,
+      "mairie": 50,
+      "clinique": 64,
+      "motel": 48,
+      "bar": 10,
+      "salon_coiffure": 12,
+      "maison_dunes": 16,
+      "maison_port": 21,
+      "maison_phare": 39,
+      "cimetiere": 37,
+      "foret": 50,
+      "marais": 35,
+      "plage": 32
+    },
+    "mairie": {
+      "place_centrale": 45,
+      "commissariat": 71,
+      "bibliotheque": 48,
+      "cafe": 41,
+      "epicerie": 60,
+      "eglise": 26,
+      "parc": 67,
+      "ruelle": 24,
+      "entrepot": 26,
+      "maison_nord": 61,
+      "maison_est": 12,
+      "maison_ouest": 76,
+      "maison_sud": 50,
+      "mairie": 0,
+      "clinique": 16,
+      "motel": 14,
+      "bar": 58,
+      "salon_coiffure": 40,
+      "maison_dunes": 64,
+      "maison_port": 53,
+      "maison_phare": 35,
+      "cimetiere": 17,
+      "foret": 80,
+      "marais": 77,
+      "plage": 50
+    },
+    "clinique": {
+      "place_centrale": 55,
+      "commissariat": 67,
+      "bibliotheque": 44,
+      "cafe": 41,
+      "epicerie": 60,
+      "eglise": 40,
+      "parc": 81,
+      "ruelle": 38,
+      "entrepot": 22,
+      "maison_nord": 57,
+      "maison_est": 26,
+      "maison_ouest": 74,
+      "maison_sud": 64,
+      "mairie": 16,
+      "clinique": 0,
+      "motel": 28,
+      "bar": 72,
+      "salon_coiffure": 54,
+      "maison_dunes": 78,
+      "maison_port": 67,
+      "maison_phare": 49,
+      "cimetiere": 31,
+      "foret": 76,
+      "marais": 91,
+      "plage": 64
+    },
+    "motel": {
+      "place_centrale": 47,
+      "commissariat": 83,
+      "bibliotheque": 60,
+      "cafe": 43,
+      "epicerie": 62,
+      "eglise": 24,
+      "parc": 65,
+      "ruelle": 26,
+      "entrepot": 38,
+      "maison_nord": 73,
+      "maison_est": 24,
+      "maison_ouest": 78,
+      "maison_sud": 48,
+      "mairie": 14,
+      "clinique": 28,
+      "motel": 0,
+      "bar": 56,
+      "salon_coiffure": 38,
+      "maison_dunes": 52,
+      "maison_port": 41,
+      "maison_phare": 23,
+      "cimetiere": 11,
+      "foret": 92,
+      "marais": 77,
+      "plage": 38
+    },
+    "bar": {
+      "place_centrale": 17,
+      "commissariat": 33,
+      "bibliotheque": 30,
+      "cafe": 33,
+      "epicerie": 14,
+      "eglise": 34,
+      "parc": 13,
+      "ruelle": 36,
+      "entrepot": 56,
+      "maison_nord": 25,
+      "maison_est": 48,
+      "maison_ouest": 28,
+      "maison_sud": 10,
+      "mairie": 58,
+      "clinique": 72,
+      "motel": 56,
+      "bar": 0,
+      "salon_coiffure": 20,
+      "maison_dunes": 18,
+      "maison_port": 29,
+      "maison_phare": 47,
+      "cimetiere": 45,
+      "foret": 42,
+      "marais": 27,
+      "plage": 40
+    },
+    "salon_coiffure": {
+      "place_centrale": 15,
+      "commissariat": 51,
+      "bibliotheque": 28,
+      "cafe": 15,
+      "epicerie": 30,
+      "eglise": 16,
+      "parc": 31,
+      "ruelle": 18,
+      "entrepot": 38,
+      "maison_nord": 41,
+      "maison_est": 30,
+      "maison_ouest": 46,
+      "maison_sud": 12,
+      "mairie": 40,
+      "clinique": 54,
+      "motel": 38,
+      "bar": 20,
+      "salon_coiffure": 0,
+      "maison_dunes": 26,
+      "maison_port": 19,
+      "maison_phare": 31,
+      "cimetiere": 27,
+      "foret": 60,
+      "marais": 45,
+      "plage": 24
+    },
+    "maison_dunes": {
+      "place_centrale": 23,
+      "commissariat": 49,
+      "bibliotheque": 36,
+      "cafe": 39,
+      "epicerie": 28,
+      "eglise": 40,
+      "parc": 29,
+      "ruelle": 42,
+      "entrepot": 62,
+      "maison_nord": 39,
+      "maison_est": 54,
+      "maison_ouest": 44,
+      "maison_sud": 16,
+      "mairie": 64,
+      "clinique": 78,
+      "motel": 52,
+      "bar": 18,
+      "salon_coiffure": 26,
+      "maison_dunes": 0,
+      "maison_port": 13,
+      "maison_phare": 31,
+      "cimetiere": 47,
+      "foret": 58,
+      "marais": 43,
+      "plage": 24
+    },
+    "maison_port": {
+      "place_centrale": 24,
+      "commissariat": 60,
+      "bibliotheque": 37,
+      "cafe": 32,
+      "epicerie": 39,
+      "eglise": 29,
+      "parc": 40,
+      "ruelle": 31,
+      "entrepot": 51,
+      "maison_nord": 50,
+      "maison_est": 43,
+      "maison_ouest": 55,
+      "maison_sud": 21,
+      "mairie": 53,
+      "clinique": 67,
+      "motel": 41,
+      "bar": 29,
+      "salon_coiffure": 19,
+      "maison_dunes": 13,
+      "maison_port": 0,
+      "maison_phare": 20,
+      "cimetiere": 36,
+      "foret": 69,
+      "marais": 54,
+      "plage": 13
+    },
+    "maison_phare": {
+      "place_centrale": 42,
+      "commissariat": 78,
+      "bibliotheque": 55,
+      "cafe": 38,
+      "epicerie": 57,
+      "eglise": 23,
+      "parc": 58,
+      "ruelle": 25,
+      "entrepot": 37,
+      "maison_nord": 68,
+      "maison_est": 25,
+      "maison_ouest": 73,
+      "maison_sud": 39,
+      "mairie": 35,
+      "clinique": 49,
+      "motel": 23,
+      "bar": 47,
+      "salon_coiffure": 31,
+      "maison_dunes": 31,
+      "maison_port": 20,
+      "maison_phare": 0,
+      "cimetiere": 18,
+      "foret": 87,
+      "marais": 72,
+      "plage": 17
+    },
+    "cimetiere": {
+      "place_centrale": 36,
+      "commissariat": 72,
+      "bibliotheque": 49,
+      "cafe": 32,
+      "epicerie": 51,
+      "eglise": 13,
+      "parc": 54,
+      "ruelle": 15,
+      "entrepot": 27,
+      "maison_nord": 62,
+      "maison_est": 13,
+      "maison_ouest": 67,
+      "maison_sud": 37,
+      "mairie": 17,
+      "clinique": 31,
+      "motel": 11,
+      "bar": 45,
+      "salon_coiffure": 27,
+      "maison_dunes": 47,
+      "maison_port": 36,
+      "maison_phare": 18,
+      "cimetiere": 0,
+      "foret": 81,
+      "marais": 66,
+      "plage": 33
+    },
+    "foret": {
+      "place_centrale": 45,
+      "commissariat": 15,
+      "bibliotheque": 34,
+      "cafe": 51,
+      "epicerie": 32,
+      "eglise": 70,
+      "parc": 29,
+      "ruelle": 68,
+      "entrepot": 60,
+      "maison_nord": 27,
+      "maison_est": 70,
+      "maison_ouest": 16,
+      "maison_sud": 50,
+      "mairie": 80,
+      "clinique": 76,
+      "motel": 92,
+      "bar": 42,
+      "salon_coiffure": 60,
+      "maison_dunes": 58,
+      "maison_port": 69,
+      "maison_phare": 87,
+      "cimetiere": 81,
+      "foret": 0,
+      "marais": 17,
+      "plage": 80
+    },
+    "marais": {
+      "place_centrale": 36,
+      "commissariat": 30,
+      "bibliotheque": 49,
+      "cafe": 52,
+      "epicerie": 33,
+      "eglise": 55,
+      "parc": 14,
+      "ruelle": 55,
+      "entrepot": 75,
+      "maison_nord": 42,
+      "maison_est": 67,
+      "maison_ouest": 19,
+      "maison_sud": 35,
+      "mairie": 77,
+      "clinique": 91,
+      "motel": 77,
+      "bar": 27,
+      "salon_coiffure": 45,
+      "maison_dunes": 43,
+      "maison_port": 54,
+      "maison_phare": 72,
+      "cimetiere": 66,
+      "foret": 17,
+      "marais": 0,
+      "plage": 65
+    },
+    "plage": {
+      "place_centrale": 35,
+      "commissariat": 71,
+      "bibliotheque": 48,
+      "cafe": 31,
+      "epicerie": 50,
+      "eglise": 26,
+      "parc": 51,
+      "ruelle": 28,
+      "entrepot": 48,
+      "maison_nord": 61,
+      "maison_est": 40,
+      "maison_ouest": 66,
+      "maison_sud": 32,
+      "mairie": 50,
+      "clinique": 64,
+      "motel": 38,
+      "bar": 40,
+      "salon_coiffure": 24,
+      "maison_dunes": 24,
+      "maison_port": 13,
+      "maison_phare": 17,
+      "cimetiere": 33,
+      "foret": 80,
+      "marais": 65,
+      "plage": 0
     }
   }
 }

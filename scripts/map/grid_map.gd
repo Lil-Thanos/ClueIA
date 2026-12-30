@@ -4,10 +4,10 @@ extends RefCounted
 
 const LAYOUT_PATH := "res://data/map_layout.txt"
 const LOCATIONS_PATH := "res://data/locations.json"
-const WIDTH := 64
-const HEIGHT := 40
-const LEGEND := ".=:fD#~T"
-const BLOCKED := "#~T"
+const WIDTH := 96
+const HEIGHT := 56
+const LEGEND := ".=:fD#~Tsm+"
+const BLOCKED := "#~T+"
 
 var rows: PackedStringArray = []
 var tile_size: int = 16

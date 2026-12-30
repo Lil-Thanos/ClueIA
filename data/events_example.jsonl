@@ -1,13 +1,215 @@
-{"t": 0, "type": "start", "version": 1, "start_time": "08:00"}
-{"t": 0, "type": "spawn", "who": "p1", "name": "Alice", "location": "maison_nord"}
-{"t": 0, "type": "spawn", "who": "p2", "name": "Bruno", "location": "cafe"}
-{"t": 0, "type": "spawn", "who": "p3", "name": "Chloé", "location": "maison_ouest"}
-{"t": 0, "type": "spawn", "who": "p4", "name": "David", "location": "commissariat"}
-{"t": 5, "type": "move", "who": "p1", "to": "cafe", "arrive": 37}
-{"t": 10, "type": "move", "who": "p3", "to": "epicerie", "arrive": 34}
-{"t": 30, "type": "move", "who": "p2", "to": "eglise", "arrive": 51}
-{"t": 45, "type": "move", "who": "p4", "to": "ruelle", "arrive": 104}
-{"t": 70, "type": "move", "who": "p1", "to": "bibliotheque", "arrive": 89}
-{"t": 90, "type": "move", "who": "p3", "to": "place_centrale", "arrive": 105}
-{"t": 110, "type": "move", "who": "p2", "to": "parc", "arrive": 153}
-{"t": 120, "type": "move", "who": "p4", "to": "entrepot", "arrive": 142}
+{"t": 0, "type": "start", "version": 1, "start_time": "06:00"}
+{"t": 0, "type": "spawn", "who": "p1", "name": "Dexter", "location": "maison_dunes"}
+{"t": 0, "type": "spawn", "who": "p2", "name": "David", "location": "maison_nord"}
+{"t": 0, "type": "spawn", "who": "p3", "name": "Maria", "location": "maison_nord"}
+{"t": 0, "type": "spawn", "who": "p4", "name": "William", "location": "maison_ouest"}
+{"t": 0, "type": "spawn", "who": "p5", "name": "Johny", "location": "maison_est"}
+{"t": 0, "type": "spawn", "who": "p6", "name": "Apu", "location": "maison_sud"}
+{"t": 0, "type": "spawn", "who": "p7", "name": "Jack", "location": "maison_port"}
+{"t": 0, "type": "spawn", "who": "p8", "name": "Père Noah", "location": "eglise"}
+{"t": 0, "type": "spawn", "who": "p9", "name": "Rose", "location": "maison_phare"}
+{"t": 0, "type": "spawn", "who": "p10", "name": "Juliet", "location": "maison_port"}
+{"t": 0, "type": "spawn", "who": "p11", "name": "Ruby", "location": "motel"}
+{"t": 0, "type": "spawn", "who": "p12", "name": "Raph", "location": "entrepot"}
+{"t": 0, "type": "spawn", "who": "p13", "name": "Nora", "location": "motel"}
+{"t": 0, "type": "spawn", "who": "p14", "name": "Dr Simon", "location": "maison_phare"}
+{"t": 0, "type": "spawn", "who": "p15", "name": "Léo", "location": "motel"}
+{"t": 0, "type": "spawn", "who": "p16", "name": "Emma", "location": "maison_ouest"}
+{"t": 0, "type": "spawn", "who": "p17", "name": "Odette", "location": "maison_sud"}
+{"t": 29, "type": "move", "who": "p12", "to": "maison_sud", "arrive": 41}
+{"t": 43, "type": "move", "who": "p16", "to": "cafe", "arrive": 54}
+{"t": 63, "type": "move", "who": "p15", "to": "mairie", "arrive": 67}
+{"t": 80, "type": "move", "who": "p2", "to": "cafe", "arrive": 88}
+{"t": 84, "type": "move", "who": "p6", "to": "epicerie", "arrive": 89}
+{"t": 87, "type": "move", "who": "p1", "to": "cafe", "arrive": 97}
+{"t": 103, "type": "move", "who": "p4", "to": "commissariat", "arrive": 107}
+{"t": 116, "type": "move", "who": "p15", "to": "epicerie", "arrive": 131}
+{"t": 120, "type": "weather", "kind": "clear"}
+{"t": 125, "type": "move", "who": "p14", "to": "clinique", "arrive": 138}
+{"t": 137, "type": "move", "who": "p2", "to": "commissariat", "arrive": 148}
+{"t": 145, "type": "move", "who": "p5", "to": "mairie", "arrive": 148}
+{"t": 149, "type": "move", "who": "p1", "to": "clinique", "arrive": 160}
+{"t": 149, "type": "move", "who": "p9", "to": "bibliotheque", "arrive": 163}
+{"t": 157, "type": "move", "who": "p17", "to": "eglise", "arrive": 164}
+{"t": 171, "type": "move", "who": "p10", "to": "salon_coiffure", "arrive": 176}
+{"t": 171, "type": "move", "who": "p13", "to": "commissariat", "arrive": 192}
+{"t": 187, "type": "move", "who": "p3", "to": "epicerie", "arrive": 191}
+{"t": 190, "type": "move", "who": "p15", "to": "bibliotheque", "arrive": 195}
+{"t": 215, "type": "move", "who": "p8", "to": "cimetiere", "arrive": 219}
+{"t": 236, "type": "move", "who": "p17", "to": "epicerie", "arrive": 246}
+{"t": 241, "type": "move", "who": "p3", "to": "maison_nord", "arrive": 245}
+{"t": 244, "type": "move", "who": "p13", "to": "mairie", "arrive": 262}
+{"t": 250, "type": "move", "who": "p15", "to": "commissariat", "arrive": 257}
+{"t": 268, "type": "move", "who": "p8", "to": "eglise", "arrive": 272}
+{"t": 300, "type": "move", "who": "p17", "to": "place_centrale", "arrive": 304}
+{"t": 300, "type": "weather", "kind": "clear"}
+{"t": 302, "type": "move", "who": "p7", "to": "epicerie", "arrive": 312}
+{"t": 304, "type": "move", "who": "p15", "to": "entrepot", "arrive": 317}
+{"t": 340, "type": "move", "who": "p13", "to": "cafe", "arrive": 351}
+{"t": 353, "type": "move", "who": "p17", "to": "maison_sud", "arrive": 356}
+{"t": 356, "type": "move", "who": "p4", "to": "cafe", "arrive": 367}
+{"t": 367, "type": "move", "who": "p2", "to": "place_centrale", "arrive": 376}
+{"t": 374, "type": "move", "who": "p5", "to": "cafe", "arrive": 385}
+{"t": 380, "type": "move", "who": "p9", "to": "parc", "arrive": 390}
+{"t": 383, "type": "move", "who": "p1", "to": "plage", "arrive": 399}
+{"t": 386, "type": "move", "who": "p10", "to": "cafe", "arrive": 390}
+{"t": 388, "type": "move", "who": "p15", "to": "cafe", "arrive": 395}
+{"t": 410, "type": "move", "who": "p4", "to": "commissariat", "arrive": 421}
+{"t": 419, "type": "move", "who": "p2", "to": "commissariat", "arrive": 428}
+{"t": 419, "type": "move", "who": "p11", "to": "cafe", "arrive": 430}
+{"t": 420, "type": "move", "who": "p14", "to": "cafe", "arrive": 431}
+{"t": 426, "type": "move", "who": "p7", "to": "plage", "arrive": 439}
+{"t": 449, "type": "move", "who": "p5", "to": "mairie", "arrive": 460}
+{"t": 449, "type": "move", "who": "p9", "to": "bibliotheque", "arrive": 459}
+{"t": 452, "type": "move", "who": "p1", "to": "clinique", "arrive": 468}
+{"t": 453, "type": "move", "who": "p10", "to": "salon_coiffure", "arrive": 457}
+{"t": 472, "type": "move", "who": "p8", "to": "place_centrale", "arrive": 479}
+{"t": 474, "type": "move", "who": "p14", "to": "clinique", "arrive": 485}
+{"t": 475, "type": "move", "who": "p15", "to": "plage", "arrive": 483}
+{"t": 478, "type": "move", "who": "p3", "to": "parc", "arrive": 486}
+{"t": 478, "type": "move", "who": "p13", "to": "bibliotheque", "arrive": 483}
+{"t": 480, "type": "weather", "kind": "rain"}
+{"t": 531, "type": "move", "who": "p17", "to": "cimetiere", "arrive": 541}
+{"t": 537, "type": "move", "who": "p7", "to": "maison_port", "arrive": 541}
+{"t": 538, "type": "move", "who": "p12", "to": "epicerie", "arrive": 543}
+{"t": 543, "type": "move", "who": "p11", "to": "place_centrale", "arrive": 547}
+{"t": 547, "type": "move", "who": "p8", "to": "eglise", "arrive": 554}
+{"t": 548, "type": "move", "who": "p16", "to": "salon_coiffure", "arrive": 552}
+{"t": 550, "type": "move", "who": "p4", "to": "parc", "arrive": 555}
+{"t": 565, "type": "move", "who": "p3", "to": "salon_coiffure", "arrive": 573}
+{"t": 591, "type": "move", "who": "p2", "to": "mairie", "arrive": 609}
+{"t": 591, "type": "move", "who": "p12", "to": "maison_sud", "arrive": 596}
+{"t": 598, "type": "move", "who": "p4", "to": "commissariat", "arrive": 603}
+{"t": 600, "type": "move", "who": "p16", "to": "cafe", "arrive": 604}
+{"t": 601, "type": "move", "who": "p15", "to": "motel", "arrive": 611}
+{"t": 627, "type": "move", "who": "p17", "to": "parc", "arrive": 641}
+{"t": 653, "type": "move", "who": "p3", "to": "maison_nord", "arrive": 664}
+{"t": 660, "type": "weather", "kind": "rain"}
+{"t": 664, "type": "move", "who": "p11", "to": "motel", "arrive": 676}
+{"t": 666, "type": "move", "who": "p13", "to": "place_centrale", "arrive": 670}
+{"t": 685, "type": "move", "who": "p7", "to": "bar", "arrive": 693}
+{"t": 687, "type": "move", "who": "p2", "to": "commissariat", "arrive": 705}
+{"t": 718, "type": "move", "who": "p17", "to": "maison_sud", "arrive": 724}
+{"t": 725, "type": "move", "who": "p1", "to": "epicerie", "arrive": 740}
+{"t": 743, "type": "move", "who": "p9", "to": "epicerie", "arrive": 748}
+{"t": 746, "type": "move", "who": "p14", "to": "parc", "arrive": 767}
+{"t": 760, "type": "move", "who": "p5", "to": "eglise", "arrive": 767}
+{"t": 774, "type": "move", "who": "p1", "to": "maison_dunes", "arrive": 781}
+{"t": 779, "type": "move", "who": "p9", "to": "maison_phare", "arrive": 794}
+{"t": 783, "type": "move", "who": "p10", "to": "plage", "arrive": 789}
+{"t": 795, "type": "move", "who": "p6", "to": "maison_sud", "arrive": 800}
+{"t": 796, "type": "move", "who": "p5", "to": "bar", "arrive": 805}
+{"t": 802, "type": "move", "who": "p12", "to": "entrepot", "arrive": 814}
+{"t": 802, "type": "move", "who": "p14", "to": "maison_phare", "arrive": 817}
+{"t": 816, "type": "move", "who": "p2", "to": "maison_nord", "arrive": 820}
+{"t": 838, "type": "move", "who": "p4", "to": "bar", "arrive": 847}
+{"t": 840, "type": "weather", "kind": "clear"}
+{"t": 847, "type": "move", "who": "p13", "to": "bar", "arrive": 852}
+{"t": 879, "type": "move", "who": "p10", "to": "maison_port", "arrive": 883}
+{"t": 895, "type": "move", "who": "p11", "to": "bar", "arrive": 909}
+{"t": 922, "type": "move", "who": "p5", "to": "maison_est", "arrive": 934}
+{"t": 982, "type": "move", "who": "p1", "to": "marais", "arrive": 993}
+{"t": 1016, "type": "move", "who": "p4", "to": "maison_ouest", "arrive": 1023}
+{"t": 1020, "type": "weather", "kind": "rain"}
+{"t": 1030, "type": "move", "who": "p16", "to": "maison_ouest", "arrive": 1041}
+{"t": 1042, "type": "move", "who": "p1", "to": "maison_dunes", "arrive": 1053}
+{"t": 1060, "type": "move", "who": "p13", "to": "motel", "arrive": 1074}
+{"t": 1137, "type": "move", "who": "p11", "to": "motel", "arrive": 1151}
+{"t": 1200, "type": "weather", "kind": "clear"}
+{"t": 1212, "type": "move", "who": "p7", "to": "maison_port", "arrive": 1220}
+{"t": 1220, "type": "move", "who": "p1", "to": "maison_est", "arrive": 1234}
+{"t": 1239, "type": "crime", "victim": "p5", "location": "maison_est"}
+{"t": 1244, "type": "move", "who": "p1", "to": "maison_dunes", "arrive": 1258}
+{"t": 1380, "type": "weather", "kind": "rain"}
+{"t": 1471, "type": "move", "who": "p12", "to": "maison_sud", "arrive": 1483}
+{"t": 1486, "type": "move", "who": "p16", "to": "cafe", "arrive": 1497}
+{"t": 1491, "type": "move", "who": "p15", "to": "mairie", "arrive": 1495}
+{"t": 1500, "type": "discover", "location": "maison_est", "text": "Johny est retrouvé(e) sans vie : Maison Est."}
+{"t": 1505, "type": "move", "who": "p2", "to": "maison_est", "arrive": 1518}
+{"t": 1510, "type": "move", "who": "p4", "to": "maison_est", "arrive": 1527}
+{"t": 1515, "type": "move", "who": "p6", "to": "epicerie", "arrive": 1520}
+{"t": 1538, "type": "say", "who": "p2", "text": "La mort remonte à environ 02 h 30."}
+{"t": 1538, "type": "move", "who": "p1", "to": "cafe", "arrive": 1548}
+{"t": 1543, "type": "say", "who": "p2", "text": "Sur place : des traces de vase venant du marais."}
+{"t": 1548, "type": "move", "who": "p2", "to": "clinique", "arrive": 1555}
+{"t": 1551, "type": "move", "who": "p14", "to": "clinique", "arrive": 1564}
+{"t": 1560, "type": "weather", "kind": "clear"}
+{"t": 1565, "type": "say", "who": "p14", "text": "Vers 02 h 27, j'ai croisé Dexter dehors."}
+{"t": 1567, "type": "move", "who": "p15", "to": "epicerie", "arrive": 1582}
+{"t": 1575, "type": "move", "who": "p2", "to": "eglise", "arrive": 1585}
+{"t": 1586, "type": "move", "who": "p17", "to": "eglise", "arrive": 1593}
+{"t": 1594, "type": "move", "who": "p9", "to": "bibliotheque", "arrive": 1608}
+{"t": 1595, "type": "say", "who": "p8", "text": "Vers 02 h 47, j'ai croisé Dexter dehors."}
+{"t": 1599, "type": "move", "who": "p1", "to": "clinique", "arrive": 1610}
+{"t": 1605, "type": "move", "who": "p2", "to": "bibliotheque", "arrive": 1615}
+{"t": 1611, "type": "move", "who": "p3", "to": "epicerie", "arrive": 1615}
+{"t": 1614, "type": "move", "who": "p10", "to": "salon_coiffure", "arrive": 1619}
+{"t": 1624, "type": "move", "who": "p13", "to": "commissariat", "arrive": 1645}
+{"t": 1625, "type": "say", "who": "p9", "text": "Vers 02 h 27, j'ai croisé Dexter dehors."}
+{"t": 1625, "type": "move", "who": "p15", "to": "bibliotheque", "arrive": 1630}
+{"t": 1635, "type": "move", "who": "p2", "to": "epicerie", "arrive": 1640}
+{"t": 1642, "type": "move", "who": "p8", "to": "cimetiere", "arrive": 1646}
+{"t": 1650, "type": "say", "who": "p3", "text": "Je n'ai rien remarqué de particulier."}
+{"t": 1660, "type": "move", "who": "p2", "to": "epicerie", "arrive": 1660}
+{"t": 1670, "type": "say", "who": "p6", "text": "Je n'ai rien remarqué de particulier."}
+{"t": 1675, "type": "move", "who": "p2", "to": "commissariat", "arrive": 1681}
+{"t": 1676, "type": "move", "who": "p13", "to": "mairie", "arrive": 1694}
+{"t": 1681, "type": "move", "who": "p3", "to": "maison_nord", "arrive": 1685}
+{"t": 1685, "type": "move", "who": "p17", "to": "epicerie", "arrive": 1695}
+{"t": 1688, "type": "move", "who": "p15", "to": "commissariat", "arrive": 1695}
+{"t": 1696, "type": "say", "who": "p2", "text": "Tout désigne Dexter (vu dehors, sans alibi, passé par le marais). J'arrête ce suspect."}
+{"t": 1709, "type": "move", "who": "p8", "to": "eglise", "arrive": 1713}
+{"t": 1736, "type": "move", "who": "p17", "to": "place_centrale", "arrive": 1740}
+{"t": 1737, "type": "move", "who": "p15", "to": "entrepot", "arrive": 1750}
+{"t": 1740, "type": "move", "who": "p7", "to": "epicerie", "arrive": 1750}
+{"t": 1773, "type": "move", "who": "p13", "to": "cafe", "arrive": 1784}
+{"t": 1797, "type": "move", "who": "p17", "to": "maison_sud", "arrive": 1800}
+{"t": 1825, "type": "move", "who": "p10", "to": "cafe", "arrive": 1829}
+{"t": 1827, "type": "move", "who": "p1", "to": "plage", "arrive": 1843}
+{"t": 1829, "type": "move", "who": "p9", "to": "parc", "arrive": 1839}
+{"t": 1830, "type": "move", "who": "p15", "to": "cafe", "arrive": 1837}
+{"t": 1854, "type": "move", "who": "p7", "to": "plage", "arrive": 1867}
+{"t": 1855, "type": "move", "who": "p14", "to": "cafe", "arrive": 1866}
+{"t": 1861, "type": "move", "who": "p11", "to": "cafe", "arrive": 1872}
+{"t": 1883, "type": "move", "who": "p1", "to": "clinique", "arrive": 1899}
+{"t": 1884, "type": "move", "who": "p9", "to": "bibliotheque", "arrive": 1894}
+{"t": 1890, "type": "move", "who": "p10", "to": "salon_coiffure", "arrive": 1894}
+{"t": 1911, "type": "move", "who": "p15", "to": "plage", "arrive": 1919}
+{"t": 1912, "type": "move", "who": "p3", "to": "parc", "arrive": 1920}
+{"t": 1916, "type": "move", "who": "p13", "to": "bibliotheque", "arrive": 1921}
+{"t": 1929, "type": "move", "who": "p8", "to": "place_centrale", "arrive": 1936}
+{"t": 1929, "type": "move", "who": "p14", "to": "clinique", "arrive": 1940}
+{"t": 1971, "type": "move", "who": "p11", "to": "place_centrale", "arrive": 1975}
+{"t": 1976, "type": "move", "who": "p8", "to": "eglise", "arrive": 1983}
+{"t": 1979, "type": "move", "who": "p12", "to": "epicerie", "arrive": 1984}
+{"t": 1979, "type": "move", "who": "p16", "to": "salon_coiffure", "arrive": 1983}
+{"t": 1984, "type": "move", "who": "p17", "to": "cimetiere", "arrive": 1994}
+{"t": 1990, "type": "move", "who": "p7", "to": "maison_port", "arrive": 1994}
+{"t": 2009, "type": "move", "who": "p3", "to": "salon_coiffure", "arrive": 2017}
+{"t": 2033, "type": "move", "who": "p15", "to": "motel", "arrive": 2043}
+{"t": 2043, "type": "move", "who": "p16", "to": "cafe", "arrive": 2047}
+{"t": 2048, "type": "move", "who": "p12", "to": "maison_sud", "arrive": 2053}
+{"t": 2073, "type": "move", "who": "p17", "to": "parc", "arrive": 2087}
+{"t": 2093, "type": "move", "who": "p13", "to": "place_centrale", "arrive": 2097}
+{"t": 2100, "type": "move", "who": "p3", "to": "maison_nord", "arrive": 2111}
+{"t": 2104, "type": "move", "who": "p11", "to": "motel", "arrive": 2116}
+{"t": 2133, "type": "move", "who": "p7", "to": "bar", "arrive": 2141}
+{"t": 2160, "type": "move", "who": "p1", "to": "epicerie", "arrive": 2175}
+{"t": 2165, "type": "move", "who": "p17", "to": "maison_sud", "arrive": 2171}
+{"t": 2173, "type": "move", "who": "p9", "to": "epicerie", "arrive": 2178}
+{"t": 2184, "type": "move", "who": "p14", "to": "parc", "arrive": 2205}
+{"t": 2215, "type": "move", "who": "p1", "to": "maison_dunes", "arrive": 2222}
+{"t": 2222, "type": "move", "who": "p9", "to": "maison_phare", "arrive": 2237}
+{"t": 2228, "type": "move", "who": "p10", "to": "plage", "arrive": 2234}
+{"t": 2234, "type": "move", "who": "p6", "to": "maison_sud", "arrive": 2239}
+{"t": 2243, "type": "move", "who": "p12", "to": "entrepot", "arrive": 2255}
+{"t": 2259, "type": "move", "who": "p14", "to": "maison_phare", "arrive": 2274}
+{"t": 2271, "type": "move", "who": "p13", "to": "bar", "arrive": 2276}
+{"t": 2300, "type": "move", "who": "p10", "to": "maison_port", "arrive": 2304}
+{"t": 2335, "type": "move", "who": "p11", "to": "bar", "arrive": 2349}
+{"t": 2429, "type": "move", "who": "p1", "to": "marais", "arrive": 2440}
+{"t": 2470, "type": "move", "who": "p16", "to": "maison_ouest", "arrive": 2481}
+{"t": 2481, "type": "move", "who": "p13", "to": "motel", "arrive": 2495}
+{"t": 2494, "type": "move", "who": "p1", "to": "maison_dunes", "arrive": 2505}
+{"t": 2581, "type": "move", "who": "p11", "to": "motel", "arrive": 2595}
+{"t": 2664, "type": "move", "who": "p7", "to": "maison_port", "arrive": 2672}
