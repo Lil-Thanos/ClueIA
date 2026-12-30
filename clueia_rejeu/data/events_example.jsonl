@@ -1,0 +1,13 @@
+{"t": 0, "type": "start", "version": 1, "start_time": "08:00"}
+{"t": 0, "type": "spawn", "who": "p1", "name": "Alice", "location": "maison_nord"}
+{"t": 0, "type": "spawn", "who": "p2", "name": "Bruno", "location": "cafe"}
+{"t": 0, "type": "spawn", "who": "p3", "name": "Chloé", "location": "maison_ouest"}
+{"t": 0, "type": "spawn", "who": "p4", "name": "David", "location": "commissariat"}
+{"t": 5, "type": "move", "who": "p1", "to": "cafe", "arrive": 37}
+{"t": 10, "type": "move", "who": "p3", "to": "epicerie", "arrive": 34}
+{"t": 30, "type": "move", "who": "p2", "to": "eglise", "arrive": 51}
+{"t": 45, "type": "move", "who": "p4", "to": "ruelle", "arrive": 104}
+{"t": 70, "type": "move", "who": "p1", "to": "bibliotheque", "arrive": 89}
+{"t": 90, "type": "move", "who": "p3", "to": "place_centrale", "arrive": 105}
+{"t": 110, "type": "move", "who": "p2", "to": "parc", "arrive": 153}
+{"t": 120, "type": "move", "who": "p4", "to": "entrepot", "arrive": 142}

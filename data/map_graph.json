@@ -1,0 +1,362 @@
+{
+  "grid": {
+    "width": 64,
+    "height": 40,
+    "tile_size": 16
+  },
+  "nodes": [
+    {
+      "id": "place_centrale",
+      "name": "Place centrale",
+      "entrance": [
+        31,
+        24
+      ],
+      "center": [
+        32,
+        20
+      ]
+    },
+    {
+      "id": "commissariat",
+      "name": "Commissariat",
+      "entrance": [
+        10,
+        9
+      ],
+      "center": [
+        10,
+        7
+      ]
+    },
+    {
+      "id": "bibliotheque",
+      "name": "Bibliothèque",
+      "entrance": [
+        31,
+        11
+      ],
+      "center": [
+        32,
+        8
+      ]
+    },
+    {
+      "id": "cafe",
+      "name": "Café",
+      "entrance": [
+        42,
+        19
+      ],
+      "center": [
+        46,
+        19
+      ]
+    },
+    {
+      "id": "epicerie",
+      "name": "Épicerie",
+      "entrance": [
+        21,
+        19
+      ],
+      "center": [
+        18,
+        19
+      ]
+    },
+    {
+      "id": "eglise",
+      "name": "Église",
+      "entrance": [
+        51,
+        29
+      ],
+      "center": [
+        52,
+        33
+      ]
+    },
+    {
+      "id": "parc",
+      "name": "Parc",
+      "entrance": [
+        10,
+        29
+      ],
+      "center": [
+        10,
+        34
+      ]
+    },
+    {
+      "id": "ruelle",
+      "name": "Ruelle",
+      "entrance": [
+        51,
+        25
+      ],
+      "center": [
+        52,
+        20
+      ]
+    },
+    {
+      "id": "entrepot",
+      "name": "Entrepôt",
+      "entrance": [
+        55,
+        9
+      ],
+      "center": [
+        56,
+        6
+      ]
+    },
+    {
+      "id": "maison_nord",
+      "name": "Maison Nord",
+      "entrance": [
+        21,
+        8
+      ],
+      "center": [
+        22,
+        6
+      ]
+    },
+    {
+      "id": "maison_est",
+      "name": "Maison Est",
+      "entrance": [
+        58,
+        20
+      ],
+      "center": [
+        59,
+        18
+      ]
+    },
+    {
+      "id": "maison_ouest",
+      "name": "Maison Ouest",
+      "entrance": [
+        6,
+        18
+      ],
+      "center": [
+        4,
+        18
+      ]
+    },
+    {
+      "id": "maison_sud",
+      "name": "Maison Sud",
+      "entrance": [
+        29,
+        31
+      ],
+      "center": [
+        30,
+        33
+      ]
+    }
+  ],
+  "travel_cost": {
+    "place_centrale": {
+      "place_centrale": 0,
+      "commissariat": 36,
+      "bibliotheque": 13,
+      "cafe": 16,
+      "epicerie": 15,
+      "eglise": 25,
+      "parc": 26,
+      "ruelle": 23,
+      "entrepot": 39,
+      "maison_nord": 26,
+      "maison_est": 35,
+      "maison_ouest": 31,
+      "maison_sud": 9
+    },
+    "commissariat": {
+      "place_centrale": 36,
+      "commissariat": 0,
+      "bibliotheque": 25,
+      "cafe": 42,
+      "epicerie": 23,
+      "eglise": 61,
+      "parc": 20,
+      "ruelle": 59,
+      "entrepot": 51,
+      "maison_nord": 14,
+      "maison_est": 61,
+      "maison_ouest": 13,
+      "maison_sud": 41
+    },
+    "bibliotheque": {
+      "place_centrale": 13,
+      "commissariat": 25,
+      "bibliotheque": 0,
+      "cafe": 19,
+      "epicerie": 18,
+      "eglise": 38,
+      "parc": 39,
+      "ruelle": 36,
+      "entrepot": 28,
+      "maison_nord": 15,
+      "maison_est": 38,
+      "maison_ouest": 32,
+      "maison_sud": 22
+    },
+    "cafe": {
+      "place_centrale": 16,
+      "commissariat": 42,
+      "bibliotheque": 19,
+      "cafe": 0,
+      "epicerie": 21,
+      "eglise": 21,
+      "parc": 42,
+      "ruelle": 19,
+      "entrepot": 25,
+      "maison_nord": 32,
+      "maison_est": 31,
+      "maison_ouest": 43,
+      "maison_sud": 25
+    },
+    "epicerie": {
+      "place_centrale": 15,
+      "commissariat": 23,
+      "bibliotheque": 18,
+      "cafe": 21,
+      "epicerie": 0,
+      "eglise": 40,
+      "parc": 23,
+      "ruelle": 38,
+      "entrepot": 44,
+      "maison_nord": 13,
+      "maison_est": 50,
+      "maison_ouest": 24,
+      "maison_sud": 20
+    },
+    "eglise": {
+      "place_centrale": 25,
+      "commissariat": 61,
+      "bibliotheque": 38,
+      "cafe": 21,
+      "epicerie": 40,
+      "eglise": 0,
+      "parc": 43,
+      "ruelle": 4,
+      "entrepot": 24,
+      "maison_nord": 51,
+      "maison_est": 16,
+      "maison_ouest": 56,
+      "maison_sud": 26
+    },
+    "parc": {
+      "place_centrale": 26,
+      "commissariat": 20,
+      "bibliotheque": 39,
+      "cafe": 42,
+      "epicerie": 23,
+      "eglise": 43,
+      "parc": 0,
+      "ruelle": 45,
+      "entrepot": 65,
+      "maison_nord": 32,
+      "maison_est": 57,
+      "maison_ouest": 15,
+      "maison_sud": 21
+    },
+    "ruelle": {
+      "place_centrale": 23,
+      "commissariat": 59,
+      "bibliotheque": 36,
+      "cafe": 19,
+      "epicerie": 38,
+      "eglise": 4,
+      "parc": 45,
+      "ruelle": 0,
+      "entrepot": 22,
+      "maison_nord": 49,
+      "maison_est": 14,
+      "maison_ouest": 54,
+      "maison_sud": 28
+    },
+    "entrepot": {
+      "place_centrale": 39,
+      "commissariat": 51,
+      "bibliotheque": 28,
+      "cafe": 25,
+      "epicerie": 44,
+      "eglise": 24,
+      "parc": 65,
+      "ruelle": 22,
+      "entrepot": 0,
+      "maison_nord": 41,
+      "maison_est": 16,
+      "maison_ouest": 58,
+      "maison_sud": 48
+    },
+    "maison_nord": {
+      "place_centrale": 26,
+      "commissariat": 14,
+      "bibliotheque": 15,
+      "cafe": 32,
+      "epicerie": 13,
+      "eglise": 51,
+      "parc": 32,
+      "ruelle": 49,
+      "entrepot": 41,
+      "maison_nord": 0,
+      "maison_est": 51,
+      "maison_ouest": 25,
+      "maison_sud": 31
+    },
+    "maison_est": {
+      "place_centrale": 35,
+      "commissariat": 61,
+      "bibliotheque": 38,
+      "cafe": 31,
+      "epicerie": 50,
+      "eglise": 16,
+      "parc": 57,
+      "ruelle": 14,
+      "entrepot": 16,
+      "maison_nord": 51,
+      "maison_est": 0,
+      "maison_ouest": 66,
+      "maison_sud": 40
+    },
+    "maison_ouest": {
+      "place_centrale": 31,
+      "commissariat": 13,
+      "bibliotheque": 32,
+      "cafe": 43,
+      "epicerie": 24,
+      "eglise": 56,
+      "parc": 15,
+      "ruelle": 54,
+      "entrepot": 58,
+      "maison_nord": 25,
+      "maison_est": 66,
+      "maison_ouest": 0,
+      "maison_sud": 36
+    },
+    "maison_sud": {
+      "place_centrale": 9,
+      "commissariat": 41,
+      "bibliotheque": 22,
+      "cafe": 25,
+      "epicerie": 20,
+      "eglise": 26,
+      "parc": 21,
+      "ruelle": 28,
+      "entrepot": 48,
+      "maison_nord": 31,
+      "maison_est": 40,
+      "maison_ouest": 36,
+      "maison_sud": 0
+    }
+  }
+}

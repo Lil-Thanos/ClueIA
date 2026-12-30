@@ -1,0 +1,18 @@
+{
+  "tile_size": 16,
+  "locations": [
+    {"id": "place_centrale", "name": "Place centrale", "kind": "public", "indoor": false, "lit_at_night": true, "open_hours": null, "rect": {"x": 25, "y": 15, "w": 14, "h": 10}, "entrances": [[31, 24]]},
+    {"id": "commissariat", "name": "Commissariat", "kind": "institution", "indoor": true, "lit_at_night": true, "open_hours": null, "rect": {"x": 6, "y": 4, "w": 8, "h": 6}, "entrances": [[10, 9]]},
+    {"id": "bibliotheque", "name": "Bibliothèque", "kind": "public", "indoor": true, "lit_at_night": true, "open_hours": [9, 18], "rect": {"x": 27, "y": 5, "w": 10, "h": 7}, "entrances": [[31, 11]]},
+    {"id": "cafe", "name": "Café", "kind": "public", "indoor": true, "lit_at_night": true, "open_hours": [7, 23], "rect": {"x": 42, "y": 16, "w": 9, "h": 7}, "entrances": [[42, 19]]},
+    {"id": "epicerie", "name": "Épicerie", "kind": "public", "indoor": true, "lit_at_night": true, "open_hours": [8, 19], "rect": {"x": 14, "y": 16, "w": 8, "h": 6}, "entrances": [[21, 19]]},
+    {"id": "eglise", "name": "Église", "kind": "public", "indoor": true, "lit_at_night": true, "open_hours": [8, 20], "rect": {"x": 47, "y": 29, "w": 10, "h": 9}, "entrances": [[51, 29]]},
+    {"id": "parc", "name": "Parc", "kind": "public", "indoor": false, "lit_at_night": false, "open_hours": null, "rect": {"x": 3, "y": 29, "w": 14, "h": 10}, "entrances": [[10, 29]]},
+    {"id": "ruelle", "name": "Ruelle", "kind": "public", "indoor": false, "lit_at_night": false, "open_hours": null, "rect": {"x": 51, "y": 15, "w": 2, "h": 11}, "entrances": [[51, 25]]},
+    {"id": "entrepot", "name": "Entrepôt", "kind": "private", "indoor": true, "lit_at_night": false, "open_hours": null, "rect": {"x": 51, "y": 2, "w": 10, "h": 8}, "entrances": [[55, 9]]},
+    {"id": "maison_nord", "name": "Maison Nord", "kind": "private", "indoor": true, "lit_at_night": true, "open_hours": null, "rect": {"x": 19, "y": 4, "w": 6, "h": 5}, "entrances": [[21, 8]]},
+    {"id": "maison_est", "name": "Maison Est", "kind": "private", "indoor": true, "lit_at_night": true, "open_hours": null, "rect": {"x": 56, "y": 16, "w": 6, "h": 5}, "entrances": [[58, 20]]},
+    {"id": "maison_ouest", "name": "Maison Ouest", "kind": "private", "indoor": true, "lit_at_night": true, "open_hours": null, "rect": {"x": 1, "y": 16, "w": 6, "h": 5}, "entrances": [[6, 18]]},
+    {"id": "maison_sud", "name": "Maison Sud", "kind": "private", "indoor": true, "lit_at_night": true, "open_hours": null, "rect": {"x": 27, "y": 31, "w": 6, "h": 5}, "entrances": [[29, 31]]}
+  ]
+}

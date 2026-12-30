@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://caync3ylv18dr"]
+
+[ext_resource type="Script" uid="uid://dtdxuqkv0c58q" path="res://scripts/map/map_view.gd" id="1_xnhjo"]
+
+[node name="MapView" type="Node2D" unique_id=140342261]
+script = ExtResource("1_xnhjo")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=631900886]
